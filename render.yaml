@@ -9,3 +9,4 @@ services:
         value: sqlite:///./learning.db
       - key: CORS_ORIGINS
         value: "*"
+    plan: free
